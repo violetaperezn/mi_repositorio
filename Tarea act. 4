@@ -1,0 +1,130 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyOFTD2bRwjz0O/5dDvu4Bnl",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/violetaperezn/mi_repositorio/blob/main/Tarea%20act.%204\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "whCG8z1lvh84",
+        "outputId": "b5d64c86-dd32-4927-fb41-b20eb0811007"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Introduce el primer número: 1\n",
+            "Introduce el segundo número: 2\n",
+            "\n",
+            "--- MENÚ DE OPCIONES ---\n",
+            "1) Mostrar la suma de los dos números\n",
+            "2) Mostrar la resta (el primero menos el segundo)\n",
+            "3) Mostrar la multiplicación de los dos números\n",
+            "4) Salir\n",
+            "Elegí una opción: 1\n",
+            "Resultado de la suma: 3.0\n",
+            "\n",
+            "--- MENÚ DE OPCIONES ---\n",
+            "1) Mostrar la suma de los dos números\n",
+            "2) Mostrar la resta (el primero menos el segundo)\n",
+            "3) Mostrar la multiplicación de los dos números\n",
+            "4) Salir\n",
+            "Elegí una opción: 2\n",
+            "Resultado de la resta: -1.0\n",
+            "\n",
+            "--- MENÚ DE OPCIONES ---\n",
+            "1) Mostrar la suma de los dos números\n",
+            "2) Mostrar la resta (el primero menos el segundo)\n",
+            "3) Mostrar la multiplicación de los dos números\n",
+            "4) Salir\n",
+            "Elegí una opción: 3\n",
+            "Resultado de la multiplicación: 2.0\n",
+            "\n",
+            "--- MENÚ DE OPCIONES ---\n",
+            "1) Mostrar la suma de los dos números\n",
+            "2) Mostrar la resta (el primero menos el segundo)\n",
+            "3) Mostrar la multiplicación de los dos números\n",
+            "4) Salir\n"
+          ]
+        }
+      ],
+      "source": [
+        "# - Mostrar una suma de los dos números\n",
+        "#- Mostrar una resta de los dos números (el primero menos el segundo)\n",
+        "#- Mostrar una multiplicación de los dos números\n",
+        "#- Si elige esta opción se interrumpirá la impresión del menú y el programa finalizará\n",
+        "#- En caso de no introducir una opción válida, el programa informará de que no es correcta.\n",
+        "# Pedimos los números al principio\n",
+        "n1 = float(input(\"Introduce el primer número: \"))\n",
+        "n2 = float(input(\"Introduce el segundo número: \"))\n",
+        "\n",
+        "# Iniciamos el bucle para que el menú se repita\n",
+        "while True:\n",
+        "    print(\"\\n--- MENÚ DE OPCIONES ---\")\n",
+        "    print(\"1) Mostrar la suma de los dos números\")\n",
+        "    print(\"2) Mostrar la resta (el primero menos el segundo)\")\n",
+        "    print(\"3) Mostrar la multiplicación de los dos números\")\n",
+        "    print(\"4) Salir\")\n",
+        "\n",
+        "    opcion = input(\"Elegí una opción: \")\n",
+        "\n",
+        "    if opcion == \"1\":\n",
+        "        suma = n1 + n2\n",
+        "        print(f\"Resultado de la suma: {suma}\")\n",
+        "\n",
+        "    elif opcion == \"2\":\n",
+        "        resta = n1 - n2\n",
+        "        print(f\"Resultado de la resta: {resta}\")\n",
+        "\n",
+        "    elif opcion == \"3\":\n",
+        "        multi = n1 * n2\n",
+        "        print(f\"Resultado de la multiplicación: {multi}\")\n",
+        "\n",
+        "    elif opcion == \"4\":\n",
+        "        print(\"Finalizando el programa. ¡Hasta luego!\")\n",
+        "        break  # Esto interrumpe el bucle y termina el programa\n",
+        "\n",
+        "    else:\n",
+        "        print(\"La opción introducida no es correcta, intentá de nuevo.\")\n",
+        "\n"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "xw9Cl0isv25W"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
